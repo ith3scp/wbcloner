@@ -1,0 +1,35 @@
+[package]
+name = "wbcloner"
+version = "1.0.0"
+edition = "2024"
+description = "Clone static websites into a folder that works offline"
+license = "MIT"
+repository = "https://github.com/ith3scp/wbcloner"
+readme = "README.md"
+publish = false
+
+[[bin]]
+name = "wbcloner"
+path = "src/main.rs"
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "3e9501e8a2153635e32535eeb63f75ba7a620b14" }
+ureq = { version = "2", default-features = false, features = ["tls", "gzip"] }
+scraper = "0.22"
+url = "2"
+regex = "1"
+encoding_rs = "0.8"
+percent-encoding = "2"
+serde_json = "1"
+
+[build-dependencies]
+embed-resource = "3"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

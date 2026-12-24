@@ -1,0 +1,14 @@
+# Build output
+/target
+/output
+
+# Local tooling / assistant folders (never part of the project)
+.workbuddy-ai/
+.w*
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

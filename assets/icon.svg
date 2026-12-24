@@ -1,0 +1,49 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#323237"/>
+      <stop offset="0.55" stop-color="#1a1a1d"/>
+      <stop offset="1" stop-color="#0a0a0c"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="0.5" cy="-0.12" r="0.85">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.20"/>
+      <stop offset="0.55" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glyph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#cfcfd6"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3a40"/>
+      <stop offset="1" stop-color="#121214"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.12"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="22" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <!-- slab -->
+  <rect x="52" y="52" width="920" height="920" rx="208" fill="url(#bg)"/>
+  <rect x="52" y="52" width="920" height="920" rx="208" fill="url(#spot)"/>
+  <rect x="54" y="54" width="916" height="916" rx="206" fill="none" stroke="url(#rim)" stroke-width="4"/>
+  <!-- globe -->
+  <g transform="translate(512 490) scale(17.2) translate(-12 -12)" fill="none" stroke="url(#glyph)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="10"/>
+    <path d="M12 2a14.8 14.8 0 0 0 0 20 14.8 14.8 0 0 0 0-20"/>
+    <path d="M2 12h20"/>
+    <path d="M3.6 7.2c2.3 1.5 5.2 2.3 8.4 2.3s6.1-.8 8.4-2.3"/>
+    <path d="M3.6 16.8c2.3-1.5 5.2-2.3 8.4-2.3s6.1.8 8.4 2.3"/>
+  </g>
+  <!-- download badge -->
+  <g filter="url(#soft)">
+    <circle cx="742" cy="742" r="138" fill="url(#badge)" stroke="#ffffff" stroke-opacity="0.22" stroke-width="5"/>
+    <g transform="translate(742 742) scale(6.4) translate(-12 -12)">
+      <path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 0 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1zM4 19a1 1 0 0 1 1-1h14a1 1 0 1 1 0 2H5a1 1 0 0 1-1-1z" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>
