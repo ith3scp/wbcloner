@@ -1,6 +1,7 @@
 # WBCloner
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Release](https://github.com/ith3scp/wbcloner/actions/workflows/release.yml/badge.svg)](https://github.com/ith3scp/wbcloner/actions/workflows/release.yml)
 
 A native desktop app that clones a static website into a single folder that works offline:
 pages, stylesheets, scripts, images, fonts, media and JSON — rewritten to local paths, with a
@@ -8,6 +9,19 @@ small runtime shim that resolves URLs the original scripts build at runtime.
 
 Built in Rust with the [Rune](https://github.com/anomalyco/rune) UI toolkit; no browser engine,
 no Electron, no runtime dependencies.
+
+## Download
+
+Prebuilt Windows x64 binaries are attached to every
+[GitHub Release](https://github.com/ith3scp/wbcloner/releases):
+
+- `wbcloner-v<version>-windows-x64.zip` — contains `wbcloner.exe`, `README.md`, `LICENSE`
+- `wbcloner-v<version>-windows-x64.zip.sha256` — SHA-256 checksum
+
+Releases are built and published automatically by GitHub Actions
+(`.github/workflows/release.yml`) on every push to `main` and on `v*` tags. The release tag is
+`v` + the version in `Cargo.toml`; bumping that version and pushing to `main` creates the next
+release.
 
 ## Features
 
